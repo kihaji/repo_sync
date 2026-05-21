@@ -1,0 +1,5 @@
+# Runtime bare mirror clones created by git-mirror.sh
+cache/
+
+# Cron / run logs
+*.log
